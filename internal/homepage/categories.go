@@ -45,7 +45,7 @@ var PredefinedCategories = map[string]string{
 
 	"dockge":       "Container Management",
 	"portainer-ce": "Container Management",
-	"portainer-be": "Container Management",
+	"portainer-ee": "Container Management",
 	"logs":         "Container Management",
 	"dozzle":       "Container Management",
 
