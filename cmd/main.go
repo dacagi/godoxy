@@ -41,6 +41,7 @@ func main() {
 	parallel(
 		dnsproviders.InitProviders,
 		homepage.InitIconListCache,
+		homepage.InitAppListCache,
 		systeminfo.Poller.Start,
 		middleware.LoadComposeFiles,
 	)

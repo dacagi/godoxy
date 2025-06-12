@@ -17,6 +17,7 @@ const (
 
 	DataDir           = "data"
 	IconListCachePath = DataDir + "/.icon_list_cache.json"
+	AppListCachePath  = DataDir + "/.app_list_cache.json"
 
 	NamespaceHomepageOverrides = ".homepage"
 	NamespaceIconCache         = ".icon_cache"
